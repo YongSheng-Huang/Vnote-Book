@@ -1,0 +1,14 @@
+{
+  "assetsFolder": "vx_assets",
+  "autoSyncEnabled": true,
+  "description": "本记录本记录所有Git相关的笔记",
+  "id": "15b392cb-1169-4c36-b781-7ed40fe7c572",
+  "ignored": [],
+  "metadata": {},
+  "name": "Git",
+  "syncBackend": "",
+  "syncEnabled": false,
+  "syncRemoteUrl": "",
+  "tags": [],
+  "tagsModifiedUtc": 0
+}
